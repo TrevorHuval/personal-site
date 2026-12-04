@@ -7,15 +7,14 @@
       "startDate": "2023-05",
       "endDate": null,
       "highlights": [
-        "Sole developer of LSU's public .NET/SQL Server course browser (4.5K+ monthly users), taking it from Registrar mockups through feedback cycles and sign-off to production.",
-        "Redesigned the course browser's schedule data as a many-to-many model with the BI and DBA teams so sections with multiple meeting times display in full; let the Registrar set how far ahead courses publish.",
-        "Led migration of budget, inventory, and procurement applications off a DB2 mainframe, converting 164 SQL views and stored procedures to Workday-sourced data; all three live in 2025.",
-        "Ran old and new workflows side by side so any cutover could be reversed immediately, took the procurement app through user acceptance testing, then mentored two engineers through migrating two more apps.",
-        "Moved LSU's software download site to Entra ID SSO with SAML logout; built user impersonation into LSU's shared .NET library and dependent apps, so developers troubleshoot by seeing what a user sees.",
-        "Added xUnit unit tests for models, mappers, and view models to the course browser and inventory .NET rewrite.",
-        "Built a custom Claude Code skill for Workday Extend development and presented it to a 100+ person IT department, teaching a repeatable method for building skills for other applications.",
-        "Replaced a legacy faculty-certification app with Workday Extend, prototype to production in 5 months; gathered requirements with program staff and made assessment questions editable without a deployment.",
-        "Rebuilt 7 JavaScript/TypeScript CKEditor 5 plugins for LSU's knowledge base editor (70K monthly visitors), adding keyboard navigation for accessibility."
+        "Lead developer of LSU's .NET/SQL Server course browser, courseofferings.lsu.edu (4.5K+ monthly users).",
+        "Support 15 production apps (5 .NET, 3 Java, 2 PHP, 5 Nintex K2) and the shared packages they use.",
+        "Led 3 app migrations off a DB2 mainframe, converting 164 SQL views and procedures.",
+        "Ran concurrent workflows for multiple auth providers during migration; mentored the development team.",
+        "Moved a campus site to Entra ID SSO with SAML logout; added user impersonation to a shared .NET library.",
+        "Rebuilt 7 custom JS/TS plugins for a WYSIWYG editor (70K monthly visitors), adding keyboard access.",
+        "Shipped 2 Workday Extend apps (faculty certification, honors agreements), each to production in 4–5 months.",
+        "Built a Claude Code skill for Workday Extend and taught it to a 100+ person IT department."
       ],
       "tech": [
         "C#",
@@ -52,7 +51,7 @@
       "startDate": "2022-05",
       "endDate": "2022-08",
       "highlights": [
-        "Built reusable GitLab CI/CD templates with Docker and a Python tool that turned GitLab KPI data into Scrum metrics for the project manager, replacing manual tracking and saving 2+ hours weekly."
+        "Built reusable GitLab CI/CD templates with Docker and a Python metrics tool saving 2+ hours weekly."
       ],
       "tech": [
         "Docker",
