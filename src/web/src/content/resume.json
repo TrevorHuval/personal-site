@@ -7,14 +7,17 @@
       "startDate": "2023-05",
       "endDate": null,
       "highlights": [
-        "Lead developer of LSU's .NET/SQL Server course browser, courseofferings.lsu.edu (4.5K+ monthly users).",
-        "Support 15 production apps (5 .NET, 3 Java, 2 PHP, 5 Nintex K2) and the shared packages they use.",
-        "Led 3 app migrations off a DB2 mainframe, converting 164 SQL views and procedures.",
-        "Ran concurrent workflows for multiple auth providers during migration; mentored the development team.",
-        "Moved a campus site to Entra ID SSO with SAML logout; added user impersonation to a shared .NET library.",
-        "Rebuilt 7 custom JS/TS plugins for a WYSIWYG editor (70K monthly visitors), adding keyboard access.",
-        "Shipped 2 Workday Extend apps (faculty certification, honors agreements), each to production in 4–5 months.",
-        "Built a Claude Code skill for Workday Extend and taught it to a 100+ person IT department."
+        "Led development and architectural choices for courseofferings.lsu.edu, a new public course browser (4.5K+ monthly users), building its ASP.NET Core/Dapper search UI and data layer with AJAX filters and caching.",
+        "Delivered multiple meeting times per course section by specifying a many-to-many schema for BI/DBAs and rewriting queries; fixed stale schedules by diagnosing untracked ETL deletes and adding active-record filtering.",
+        "Developed 7 custom JS/TS plugins (image, file, article, and anchor) with keyboard accessibility for the WYSIWYG editor upgrade in LSU's knowledge base (~70K monthly visitors).",
+        "Revived a stalled CefSharp upgrade of the knowledge base's table-screenshot job, keeping articles with half of 220M lifetime views phone-readable through 4 years of unattended daily runs by fixing a sync-over-async deadlock, a cross-thread shutdown crash, and a blocking exit prompt.",
+        "Migrated 3 business-critical applications from a DB2 mainframe to Workday data (164 SQL views and procedures), running both versions in parallel for rollback; trained 2 developers to migrate 2 more.",
+        "Built a Claude Code skill for agentic Workday Extend development, adopted by the dev and integrations teams; demoed it to the 100+ person IT department.",
+        "Supported 15 production apps (5 .NET, 3 Java, 2 PHP, and 5 K2) through continuous development on business requirements, security, compliance, and state guidelines, including a Struts CVE fix across 8 legacy Java apps.",
+        "Resolved inventory scanner failures hitting users several times a day on spotty Wi-Fi by adding token refresh, 401 handling, and silent retries.",
+        "Moved a campus site to Entra ID SSO by hand-building SAML logout requests (DEFLATE, Base64, and URL encoding) the library stopped generating; added user impersonation to a shared .NET library.",
+        "Automated the annual budget load with a C# tool that replaced manual Excel/SSMS steps, generating single-transaction scripts with row-count rollbacks, safe reruns, and SHA-256 source hashes; used for the 2026 load.",
+        "Designed and shipped 2 Workday Extend apps as sole developer, including an honors agreement app automating ~1,000 agreements per semester with approval workflows, audit history, and automatic Honors status via EIB."
       ],
       "tech": [
         "C#",
@@ -35,7 +38,8 @@
       "startDate": "2021-11",
       "endDate": "2023-05",
       "highlights": [
-        "Implemented Spring OAuth2 authentication for Java applications and integrated the TigerCard Photo API."
+        "Upgraded 5 shared Java libraries and 2 apps to Spring 6 and Jakarta EE (SecurityFilterChain, Servlet 6 multipart, and new auto-configuration) and wrote the team's migration guide.",
+        "Upgraded 6+ apps to Bootstrap 5 and fixed WAVE accessibility errors for students with disabilities."
       ],
       "tech": [
         "Java",
@@ -51,7 +55,8 @@
       "startDate": "2022-05",
       "endDate": "2022-08",
       "highlights": [
-        "Built reusable GitLab CI/CD templates with Docker and a Python metrics tool saving 2+ hours weekly."
+        "Cut 2+ hours of weekly Scrum tracking with a Python tool that pulls metrics from the GitLab API.",
+        "Automated branch maintenance with reusable GitLab CI/CD templates running Python jobs in Docker."
       ],
       "tech": [
         "Docker",
