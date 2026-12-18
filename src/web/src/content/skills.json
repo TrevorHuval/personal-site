@@ -48,10 +48,9 @@
       "GitHub Actions",
       "Git",
       "AWS",
-      "Azure AD / Entra ID",
+      "Entra ID",
       "SAML",
-      "OAuth 2.0",
-      "AI-assisted dev (Claude)"
+      "OAuth 2.0"
     ]
   },
   {
@@ -62,6 +61,17 @@
       "Code review",
       "UAT & release management",
       "Agile/Scrum"
+    ]
+  },
+  {
+    "name": "AI tooling",
+    "items": [
+      "Claude Code",
+      "Codex",
+      "Gemini",
+      "Antigravity CLI",
+      "Local LLMs (Qwen4)",
+      "Multi-agent Git worktrees"
     ]
   }
 ]
