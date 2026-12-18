@@ -26,7 +26,7 @@
         "TypeScript",
         "Java / Spring Boot",
         "Entity Framework Core",
-        "Azure AD / Entra ID",
+        "Entra ID",
         "Workday Extend",
         "Claude Code"
       ]
@@ -44,8 +44,9 @@
       "tech": [
         "Java",
         "Spring Boot",
-        "OAuth 2.0",
-        "REST APIs"
+        "Jakarta EE",
+        "Bootstrap 5",
+        "WCAG"
       ]
     },
     {
