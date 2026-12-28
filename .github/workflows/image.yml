@@ -3,6 +3,10 @@ name: Publish container image
 on:
   push:
     branches: [main]
+  # Saturday rebuild: picks up fixes in the base images and system packages before the server's
+  # Sunday update pulls the image.
+  schedule:
+    - cron: "0 8 * * 6"
   workflow_dispatch:
 
 permissions:
@@ -44,6 +48,8 @@ jobs:
           context: src/web
           file: src/web/Dockerfile
           push: true
+          pull: true
+          no-cache: ${{ github.event_name == 'schedule' }}
           platforms: linux/amd64,linux/arm64
           build-args: |
             SITE_URL=https://trevorhuval.com
@@ -88,6 +94,8 @@ jobs:
           context: src/cms
           file: src/cms/Dockerfile
           push: true
+          pull: true
+          no-cache: ${{ github.event_name == 'schedule' }}
           platforms: linux/amd64,linux/arm64
           tags: |
             ghcr.io/trevorhuval/personal-site-cms:latest
