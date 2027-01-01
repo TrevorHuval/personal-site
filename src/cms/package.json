@@ -15,6 +15,6 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "oxlint": "^1.99.0"
+    "oxlint": "^1.100.0"
   }
 }
